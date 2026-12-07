@@ -1,65 +1,17 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+# Anderson Bones
 
-###
+**SAP ABAP | SAP S/4HANA | ABAP CDS | RAP | ADT (Eclipse)**
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-</div>
+I'm a software developer with professional experience in robotic process automation (RPA) at Sicredi. I'm currently seeking SAP ABAP Developer roles and building hands-on experience with ABAP development on SAP S/4HANA using ABAP Development Tools (ADT) in Eclipse.
 
-###
+## Selected ABAP projects
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=AndersonBones.AndersonBones&"  />
-</div>
+- **[Z02E_FLIGHT_TRAVEL](https://github.com/AndersonBones/Z02E_FLIGHT_TRAVEL)** — A travel business object built with the ABAP RESTful Application Programming Model (RAP). The repository includes CDS root and projection view entities, a metadata extension, and OData service bindings. The managed behavior defines create, update, and delete operations, persistence mapping, and locking. The projection behavior exposes those operations. [View the behavior definitions](https://github.com/AndersonBones/Z02E_FLIGHT_TRAVEL/commit/e4358101ad195661c9dfc808e9995d46a8449d55)
+- **[ZCB400_02E_ADT](https://github.com/AndersonBones/ZCB400_02E_ADT)** — ABAP CDS exercises covering associations and a parameterized CDS table function. An ABAP Managed Database Procedure (AMDP) uses SAP HANA SQLScript for fuzzy customer-name search, and an ABAP report consumes the table function.
+- **[ZBC610_02](https://github.com/AndersonBones/ZBC610_02)** — ABAP Objects exercises using the SAP flight data model. Includes ABAP SQL queries, an `AUTHORITY-CHECK` against `S_CARRID`, and class-based exceptions for missing authorization and unsupported activities.
 
-###
+## Professional experience
 
-<h1 align="center">hey there 👋</h1>
+**RPA Developer at Sicredi**
 
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm ... from ....<br><br>- 🔭 I’m working as ...<br>- 📚 I'm currently learning ...<br>- ⚡ In my free time I ...</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=AndersonBones&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
+I developed process automations using UiPath, Python, and SQL, and integrated SoftExpert with UiPath. I worked with business teams to gather requirements, assess technical feasibility, and translate business rules into automation workflows.
